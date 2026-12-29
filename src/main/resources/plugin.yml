@@ -1,0 +1,20 @@
+name: FFAPlugin
+version: 1.0
+main: com.example.ffa.FFAPlugin
+api-version: 1.21
+commands:
+  ffa:
+    description: Телепортация в мир FFA
+    usage: /ffa
+  grief:
+    description: Возврат в исходную точку
+    usage: /grief
+  ignore:
+    description: Игнорировать сообщения игрока
+    usage: /ignore <ник>
+  ignorepvp:
+    description: Запретить PvP с игроком
+    usage: /ignorepvp <ник>
+  ffaplugin:
+    description: Управление плагином FFA
+    usage: /ffaplugin <reload|setspawn|info>
