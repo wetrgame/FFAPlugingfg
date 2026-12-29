@@ -176,14 +176,13 @@ public class FFAPlugin extends JavaPlugin {
         player.getInventory().clear();
         player.getInventory().setArmorContents(null);
 
-        player.getInventory().setHelmet(createEnchantedItem(Material.DIAMOND_HELMET, Enchantment.PROTECTION_ENVIRONMENTAL, 3));
-        player.getInventory().setChestplate(createEnchantedItem(Material.DIAMOND_CHESTPLATE, Enchantment.PROTECTION_ENVIRONMENTAL, 3));
-        player.getInventory().setLeggings(createEnchantedItem(Material.DIAMOND_LEGGINGS, Enchantment.PROTECTION_ENVIRONMENTAL, 3));
-        player.getInventory().setBoots(createEnchantedItem(Material.DIAMOND_BOOTS, Enchantment.PROTECTION_ENVIRONMENTAL, 3));
+        player.getInventory().setHelmet(createEnchantedItem(Material.DIAMOND_HELMET, Enchantment.PROTECTION, 3));
+        player.getInventory().setChestplate(createEnchantedItem(Material.DIAMOND_CHESTPLATE, Enchantment.PROTECTION, 3));
+        player.getInventory().setLeggings(createEnchantedItem(Material.DIAMOND_LEGGINGS, Enchantment.PROTECTION, 3));
+        player.getInventory().setBoots(createEnchantedItem(Material.DIAMOND_BOOTS, Enchantment.PROTECTION, 3));
 
         player.getInventory().addItem(createEnchantedItem(Material.DIAMOND_SWORD, null, 0));
-        player.getInventory().addItem(createEnchantedItem(Material.WOODEN_SWORD, Enchantment.DAMAGE_ALL, 2));
-        player.getInventory().addItem(new ItemStack(Material.GOLDEN_APPLE, 8));
+        player.getInventory().addItem(createEnchantedItem(Material.WOODEN_SWORD, Enchantment.SHARPNESS, 2));
     }
 
     private ItemStack createEnchantedItem(Material material, Enchantment ench, int level) {
